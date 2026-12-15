@@ -2,6 +2,8 @@
 
 # Ted Mosby Is Not a Jerk!
 
+Archived reconstruction of the Ted Mosby Is Not a Jerk! website captured on 2025.
+
 **Click <a href="https://adevnameddell.github.io/linsonbreastlawsuit.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 The aim is to retain the original presentation, content, imagery, navigation, and overall layout while keeping recovered assets available locally where possible.
