@@ -19,7 +19,7 @@ The original 800-pixel table layout, colors, typography, wording, images, and na
 - `gftestimonies/natalie.html` — Natalie
 - `index/conanobrien.html` — Conan O'Brien
 
-## Run locally
+## Or Run locally
 
 From this folder, run:
 
